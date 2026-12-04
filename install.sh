@@ -49,6 +49,8 @@ PKGS=(
     yad
     # desktop widget (clock + calendar on the wallpaper)
     python-gobject gtk3 gtk-layer-shell
+    # office suite (Writer, Calc, Impress) + English spellcheck
+    libreoffice-fresh hunspell hunspell-en_us
     # shell prompt
     zsh starship
     # editor (node: coc/prettier, rg: :Rg, go: vim-go, tree-sitter-cli+gcc: parsers)
